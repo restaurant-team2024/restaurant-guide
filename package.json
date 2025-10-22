@@ -1,0 +1,9 @@
+{
+  "name": "restaurant-guide",
+  "version": "1.0.0",
+  "description": "Restaurant Guide Website",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src"
+  }
+}
